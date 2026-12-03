@@ -1,1 +1,602 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Comércio de Produtos Alimentícios</title>
+
+<meta name="description" content="Comércio varejista de produtos alimentícios em geral. Entre em contato para mais informações.">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.navbar {
+    box-shadow: 0 2px 10px #ddd;
+}
+
+.navbar-brand {
+    color: #198754;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background: linear-gradient(90deg, #0009, #0005),
+    url("https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600")
+    center/cover;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.section {
+    padding: 75px 0;
+}
+
+.section-title {
+    color: #198754;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.category-card {
+    border: none;
+    box-shadow: 0 4px 15px #ddd;
+    height: 100%;
+    transition: .3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.category-card img {
+    height: 210px;
+    object-fit: cover;
+}
+
+.category-card h5 {
+    color: #198754;
+    font-weight: bold;
+}
+
+.btn-green {
+    background: #198754;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.btn-green:hover {
+    background: #11663e;
+    color: white;
+}
+
+.about-img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.contact {
+    background: #eaf6ee;
+}
+
+.contact-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    height: 100%;
+}
+
+.contact-card i {
+    font-size: 32px;
+    color: #198754;
+}
+
+footer {
+    background: #17271d;
+    color: white;
+    padding: 55px 0 20px;
+}
+
+footer p, footer a {
+    color: #ddd;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #7cdda0;
+}
+
+.footer-bottom {
+    border-top: 1px solid #ffffff33;
+    margin-top: 30px;
+    padding-top: 20px;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #25d366;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+    z-index: 999;
+    text-decoration: none;
+    box-shadow: 0 3px 12px #999;
+}
+
+@media(max-width:768px) {
+    .hero {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<nav class="navbar navbar-expand-lg bg-white sticky-top">
+<div class="container">
+
+<a class="navbar-brand" href="#inicio">
+<i class="bi bi-basket2-fill"></i>
+Comércio de Alimentos
+</a>
+
+<button class="navbar-toggler" type="button"
+data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto align-items-lg-center">
+
+<li class="nav-item">
+<a class="nav-link" href="#inicio">Início</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#sobre">Sobre</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#produtos">Produtos</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contato">Contato</a>
+</li>
+
+<li class="nav-item ms-lg-3">
+<a class="btn-green" href="https://wa.me/5548991493430">
+<i class="bi bi-whatsapp"></i> WhatsApp
+</a>
+</li>
+
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- BANNER -->
+<header class="hero" id="inicio">
+<div class="container">
+<div class="row">
+<div class="col-lg-8">
+
+<span class="badge bg-success mb-3">
+COMÉRCIO DE PRODUTOS ALIMENTÍCIOS
+</span>
+
+<h1>Produtos alimentícios para o seu dia a dia</h1>
+
+<p class="lead mt-4">
+Atuação no comércio varejista de produtos alimentícios
+em geral, com diferentes categorias de alimentos
+e produtos destinados ao consumo cotidiano.
+</p>
+
+<a href="#produtos" class="btn-green d-inline-block mt-3">
+Conheça nossas categorias
+</a>
+
+</div>
+</div>
+</div>
+</header>
+
+<!-- SOBRE -->
+<section class="section" id="sobre">
+<div class="container">
+<div class="row align-items-center g-5">
+
+<div class="col-lg-6">
+<img class="about-img"
+src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=1000"
+alt="Variedade de alimentos">
+</div>
+
+<div class="col-lg-6">
+
+<h2 class="section-title">Sobre nossa empresa</h2>
+
+<p>
+A empresa 70.101.455 Lidyane Eichenberg atua no
+segmento de comércio varejista de produtos
+alimentícios em geral.
+</p>
+
+<p>
+Nossa atividade contempla o comércio de diferentes
+categorias de alimentos e produtos alimentícios,
+incluindo produtos especializados não especificados
+anteriormente.
+</p>
+
+<p>
+Buscamos oferecer informações claras sobre nossa
+atividade comercial e facilitar o contato com
+clientes e interessados.
+</p>
+
+<a href="https://wa.me/5548991493430" class="btn-green">
+Fale conosco
+</a>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- PRODUTOS -->
+<section class="section bg-light" id="produtos">
+<div class="container">
+
+<div class="text-center mb-5">
+<h2 class="section-title">Categorias de produtos</h2>
+<p>Conheça algumas categorias do segmento alimentício.</p>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-6 col-lg-4">
+<div class="card category-card">
+<img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800"
+alt="Frutas e vegetais">
+<div class="card-body">
+<h5>Frutas e vegetais</h5>
+<p>Produtos naturais e vegetais utilizados na alimentação cotidiana.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="card category-card">
+<img src="https://images.unsplash.com/photo-1608198093002-ad4e005484d1?w=800"
+alt="Pães">
+<div class="card-body">
+<h5>Produtos de padaria</h5>
+<p>Produtos de panificação e itens relacionados à alimentação.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="card category-card">
+<img src="https://images.unsplash.com/photo-1580915411954-282cb1b0d780?w=800"
+alt="Alimentos embalados">
+<div class="card-body">
+<h5>Alimentos embalados</h5>
+<p>Produtos alimentícios acondicionados para comercialização.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="card category-card">
+<img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=800"
+alt="Alimentos variados">
+<div class="card-body">
+<h5>Alimentos variados</h5>
+<p>Diferentes categorias de produtos alimentícios.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="card category-card">
+<img src="https://images.unsplash.com/photo-1543168256-418811576931?w=800"
+alt="Produtos alimentícios">
+<div class="card-body">
+<h5>Produtos diversos</h5>
+<p>Mercadorias relacionadas ao comércio varejista de alimentos.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="card category-card">
+<img src="https://images.unsplash.com/photo-1547592180-84b1e3e7e8c5?w=800"
+alt="Alimentação">
+<div class="card-body">
+<h5>Outros produtos alimentícios</h5>
+<p>Outras categorias conforme a atividade comercial da empresa.</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- COMPROMISSO -->
+<section class="section">
+<div class="container text-center">
+
+<h2 class="section-title">Nosso compromisso</h2>
+
+<div class="row g-4 mt-3">
+
+<div class="col-md-4">
+<i class="bi bi-basket2 text-success fs-1"></i>
+<h5 class="mt-3">Variedade</h5>
+<p>Diferentes categorias de produtos alimentícios.</p>
+</div>
+
+<div class="col-md-4">
+<i class="bi bi-chat-dots text-success fs-1"></i>
+<h5 class="mt-3">Atendimento</h5>
+<p>Comunicação direta para informações e solicitações.</p>
+</div>
+
+<div class="col-md-4">
+<i class="bi bi-info-circle text-success fs-1"></i>
+<h5 class="mt-3">Transparência</h5>
+<p>Informações institucionais apresentadas com clareza.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTATO -->
+<section class="section contact" id="contato">
+<div class="container">
+
+<div class="text-center mb-5">
+<h2 class="section-title">Entre em contato</h2>
+<p>Estamos disponíveis pelos canais abaixo.</p>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="contact-card text-center">
+<i class="bi bi-whatsapp"></i>
+<h5 class="mt-3">WhatsApp</h5>
+<p>(48) 99149-3430</p>
+<a href="https://wa.me/5548991493430" class="btn-green">
+Enviar mensagem
+</a>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="contact-card text-center">
+<i class="bi bi-envelope"></i>
+<h5 class="mt-3">E-mail</h5>
+<p>lidygmm@gmail.com</p>
+<a href="mailto:lidygmm@gmail.com" class="btn-green">
+Enviar e-mail
+</a>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="contact-card text-center">
+<i class="bi bi-telephone"></i>
+<h5 class="mt-3">Telefone</h5>
+<p>(48) 99149-3430</p>
+<a href="tel:+5548991493430" class="btn-green">
+Ligar agora
+</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- POLÍTICA DE PRIVACIDADE -->
+<section class="section bg-light" id="privacidade">
+<div class="container">
+
+<div class="bg-white p-4 p-md-5 rounded shadow-sm">
+
+<h2 class="section-title">Política de Privacidade</h2>
+
+<h5>1. Privacidade</h5>
+<p>
+A empresa 70.101.455 Lidyane Eichenberg respeita
+a privacidade dos visitantes deste site e busca
+proteger as informações pessoais compartilhadas
+por meio dos canais de atendimento.
+</p>
+
+<h5>2. Coleta de informações</h5>
+<p>
+Este site institucional não possui formulários próprios
+de cadastro. Informações enviadas voluntariamente
+por e-mail ou WhatsApp poderão ser utilizadas para
+responder às solicitações dos visitantes.
+</p>
+
+<h5>3. Compartilhamento de dados</h5>
+<p>
+Não comercializamos dados pessoais dos visitantes.
+Os serviços externos de comunicação possuem suas
+próprias políticas de privacidade.
+</p>
+
+<h5>4. Cookies</h5>
+<p>
+Recursos externos utilizados neste site, como hospedagem,
+imagens e bibliotecas de programação, podem possuir
+suas próprias práticas de coleta de informações.
+</p>
+
+<h5>5. Direitos dos titulares</h5>
+<p>
+Os titulares poderão exercer seus direitos previstos
+na Lei Geral de Proteção de Dados (LGPD), conforme
+aplicável, mediante contato com a empresa.
+</p>
+
+<h5>6. Contato sobre privacidade</h5>
+<p>
+E-mail: <a href="mailto:lidygmm@gmail.com">lidygmm@gmail.com</a><br>
+Telefone: (48) 99149-3430
+</p>
+
+<p class="text-secondary">
+Última atualização: dezembro de 2026.
+</p>
+
+</div>
+</div>
+</section>
+
+<!-- RODAPÉ -->
+<footer>
+<div class="container">
+
+<div class="row g-4">
+
+<div class="col-lg-4">
+<h5>Comércio de Alimentos</h5>
+<p>
+Comércio varejista de produtos alimentícios em geral
+ou especializado em produtos alimentícios não
+especificados anteriormente.
+</p>
+</div>
+
+<div class="col-lg-4">
+<h5>Informações de Registro</h5>
+
+<p>
+<strong>CNPJ:</strong><br>
+70.101.455/0001-89<br>
+70101455000189
+</p>
+
+<p>
+<strong>Razão Social:</strong><br>
+70.101.455 Lidyane Eichenberg
+</p>
+</div>
+
+<div class="col-lg-4">
+<h5>Contatos</h5>
+
+<p>
+<strong>E-mail:</strong><br>
+<a href="mailto:lidygmm@gmail.com">
+lidygmm@gmail.com
+</a>
+</p>
+
+<p>
+<strong>Telefone / WhatsApp:</strong><br>
+<a href="tel:+5548991493430">
+(48) 99149-3430
+</a>
+</p>
+
+<h5>Localização</h5>
+
+<p>
+Rua Gumercindo Ferreira, 149<br>
+Bairro: Praia João Rosa<br>
+CEP: 88160-306<br>
+Município: Biguaçu<br>
+Estado: Santa Catarina<br>
+Brasil
+</p>
+</div>
+
+</div>
+
+<div class="footer-bottom text-center">
+
+<p>
+<a href="#privacidade">Política de Privacidade</a>
+</p>
+
+<p class="mb-0">
+© <span id="ano"></span>
+70.101.455 Lidyane Eichenberg.
+Todos os direitos reservados.
+</p>
+
+</div>
+</div>
+</footer>
+
+<!-- WHATSAPP FLUTUANTE -->
+<a href="https://wa.me/5548991493430"
+class="whatsapp"
+target="_blank"
+rel="noopener noreferrer"
+aria-label="WhatsApp">
+<i class="bi bi-whatsapp"></i>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+document.getElementById("ano").textContent =
+new Date().getFullYear();
+</script>
+
+</body>
+</html>
+
